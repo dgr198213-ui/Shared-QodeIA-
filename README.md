@@ -1,5 +1,10 @@
 # @qodeia/shared
 
+[![CI](https://github.com/dgr198213-ui/Shared-QodeIA-/actions/workflows/ci.yml/badge.svg)](https://github.com/dgr198213-ui/Shared-QodeIA-/actions)
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
+[![npm](https://img.shields.io/badge/npm-9.0-blue.svg)](https://www.npmjs.com/)
+
 Paquetes compartidos del ecosistema QodeIA para usar en Plataforma-qd, Mi-agente-QodeIA- y Web-QodeIA-.
 
 ## Paquetes Incluidos

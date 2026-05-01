@@ -1,0 +1,11 @@
+# CODEOWNERS - QodeIA Ecosystem
+
+# Default owner for all files
+*       @dgr198213-ui
+
+# Code review required for critical paths
+/.github/workflows/   @dgr198213-ui
+/src/                  @dgr198213-ui
+
+# Security sensitive files
+.env*                  @dgr198213-ui
